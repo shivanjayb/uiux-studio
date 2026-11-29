@@ -1,0 +1,4 @@
+interface:
+  display_name: "UIUX Studio"
+  short_description: "Research, test, build and improve web interfaces"
+  default_prompt: "Use $uiux-studio to review and improve my local web app using the full syllabus workflow."

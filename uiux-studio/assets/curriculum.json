@@ -1,0 +1,2239 @@
+{
+  "schema_version": 1,
+  "course": "2313402",
+  "title": "User Interface and User Experience Design",
+  "institution": "K.K.Wagh Institute of Engineering Education and Research, Nashik",
+  "pattern": "2023",
+  "semester": "VII",
+  "source": {
+    "filename": "Supplied official course syllabus (3-page PDF)",
+    "sha256": "64b98f17f4e13a90d019ee0c7c43d41e063ad6b12fd4346516e87726eaa44845",
+    "pages": 3,
+    "verified_by": "text extraction plus visual inspection of all three pages",
+    "syllabus_coverage": "all named course-content topics and subtopics atomized; exact labels sometimes split at conjunctions; no new academic subtopics inferred as official"
+  },
+  "topic_counts": {
+    "I": 26,
+    "II": 27,
+    "III": 16,
+    "IV": 23,
+    "V": 28
+  },
+  "topics": [
+    {
+      "id": "I-01",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "I/P channels",
+      "section": "accessibility",
+      "meaning": "People receive information through vision, hearing and touch; critical meaning should not depend on only one unavailable sensory channel.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-01",
+        "references/accessibility-testing.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "usability"
+      ]
+    },
+    {
+      "id": "I-02",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "O/P channels",
+      "section": "interaction",
+      "meaning": "People act through speech, typing, gestures and movement; important tasks need workable supported input methods and appropriate precision demands.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-02",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "I-03",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "Human Memory",
+      "section": "usability",
+      "meaning": "Distinguish sensory, working and long-term memory; preserve task context and favor recognition over cross-screen recall.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-03",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-04",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "thinking",
+      "section": "usability",
+      "meaning": "Reasoning, decision and problem solving depend on understandable goals, available actions and interpretable results.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-04",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-05",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "emotion",
+      "section": "usability",
+      "meaning": "Frustration, confidence and stress influence exploration and recovery; evaluate difficult moments as well as successful completion.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-05",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-06",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "individual difference (diversity)",
+      "section": "accessibility",
+      "meaning": "Abilities, experience, culture, language and environment vary; define audience variation and avoid an imagined universal user.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-06",
+        "references/accessibility-testing.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "usability"
+      ]
+    },
+    {
+      "id": "I-07",
+      "unit": "I",
+      "source_page": 1,
+      "group": "The Human",
+      "topic": "human psychology",
+      "section": "usability",
+      "meaning": "Perception, attention, learning and judgment provide explanatory lenses that require task evidence rather than fixed UI formulas.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-07",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-08",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "The Relationship Between UI and UX",
+      "section": "usability",
+      "meaning": "UI provides visual and interactive mechanisms within the broader experience of achieving a goal before, during and after use.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-08",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-09",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Roles in UI/UX",
+      "section": "research",
+      "meaning": "Assign research, IA, interaction, visual, writing, accessibility and engineering responsibilities with distinct evidence ownership.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-09",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-10",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "A Brief historical Overview of Interface Design",
+      "section": "background",
+      "meaning": "Command interfaces, GUI, web, mobile and newer modalities explain inherited conventions without making obsolete tools mandatory.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-10",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-11",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Interface Conventions",
+      "section": "interaction",
+      "meaning": "Familiar platform and product patterns help transfer learning; departures need a task-relevant reason and validation.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-11",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "I-12",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Approaches to Screen Based UI",
+      "section": "visual",
+      "meaning": "Select screen composition, hierarchy and interaction patterns for content, user task and viewing conditions.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-12",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-13",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Template vs Content",
+      "section": "visual",
+      "meaning": "A reusable structure must accommodate actual and extreme content rather than making content fit a decorative placeholder.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-13",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-14",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Formal Elements of Interface Design",
+      "section": "visual",
+      "meaning": "Layout, typography, color, images, icons and graphics communicate relationships and priority.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-14",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-15",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Active Elements of Interface Design",
+      "section": "interaction",
+      "meaning": "Buttons, selectors, fields and other controls need perceivable purpose, meaningful states and reliable activation.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-15",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "I-16",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Composing the Elements of Interface Design",
+      "section": "visual",
+      "meaning": "Alignment, hierarchy, grouping, balance and spacing should support comprehension and task order.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-16",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-17",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "UI Design Process",
+      "section": "research",
+      "meaning": "Analyze users, tasks and environment, explore a design, implement and validate iteratively.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-17",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-18",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Visual Communication design component in Interface Design",
+      "section": "visual",
+      "meaning": "Use visual signals to express meaning and status while preserving nonvisual and non-color equivalents.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-18",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-19",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to User Interface Design (UI)",
+      "topic": "Application of UI design",
+      "section": "background",
+      "meaning": "Apply interface reasoning to the actual medium such as web, mobile, commerce, wearables, education or immersive systems; do not add irrelevant features.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-19",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-20",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Sketch",
+      "section": "background",
+      "meaning": "A vector interface-design tool is a means to create visual artifacts; choose tool compatibility and available workflow rather than requiring this product.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-20",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-21",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Wireframe",
+      "section": "visual",
+      "meaning": "A structural representation tests grouping and task flow before visual polish; choose fidelity according to the decision.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-21",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "I-22",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Invision",
+      "section": "background",
+      "meaning": "The syllabus lists a historical prototyping/collaboration tool; understand its category without assuming current service availability.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-22",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-23",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Axure",
+      "section": "background",
+      "meaning": "The syllabus example illustrates interactive prototypes including conditional behavior; an equivalent available workflow may be used.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-23",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-24",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Figma",
+      "section": "background",
+      "meaning": "The syllabus example illustrates collaborative interface design, components and prototypes; tool choice is not itself evidence of usability.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-24",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-25",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Flutter",
+      "section": "background",
+      "meaning": "This is a cross-platform implementation framework, distinct from a wireframe or static design file; do not migrate an existing app merely to use it.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-25",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "I-26",
+      "unit": "I",
+      "source_page": 1,
+      "group": "Introduction to Design Technologies and Tools",
+      "topic": "Mockups",
+      "section": "visual",
+      "meaning": "A detailed visual preview helps evaluate appearance and content but cannot alone verify real interaction or recovery.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#i-26",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "II-01",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Foundation of UX design",
+      "section": "research",
+      "meaning": "Ground design in user goals and context, explicit evidence and repeated learning rather than arbitrary screen generation.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-01",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-02",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Good design",
+      "section": "usability",
+      "meaning": "A good design supports useful, understandable, efficient, inclusive and recoverable task completion in its stated context.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-02",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-03",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "poor design",
+      "section": "usability",
+      "meaning": "Confusion, hidden state, needless work and repeated failure are warning signs; distinguish observed friction from style preference.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-03",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-04",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Understanding Your Users",
+      "section": "research",
+      "meaning": "Use observation, interviews and other suitable evidence to understand goals, constraints and workarounds; label assumed personas.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-04",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-05",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Designing the Experience",
+      "section": "research",
+      "meaning": "Connect user journeys, touchpoints, content, task flows and system states to the desired outcome.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-05",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-06",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Elements of user Experience",
+      "section": "usability",
+      "meaning": "Usefulness, usability, content, aesthetics and emotional response interact across the complete experience.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-06",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-07",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Visual Design Principles",
+      "section": "visual",
+      "meaning": "Contrast, alignment, proximity, hierarchy and whitespace make relationships understandable when validated with real content.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-07",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "II-08",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Functional Layout",
+      "section": "visual",
+      "meaning": "Choose grids, order and responsive behavior to support tasks and reading, without treating one scanning pattern as universal.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-08",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "II-09",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Interaction design",
+      "section": "interaction",
+      "meaning": "Specify user actions and system responses including alternate, pending, failure and recovery states.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-09",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "II-10",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Introduction to the Interface",
+      "section": "interaction",
+      "meaning": "The interface mediates action and feedback; assess whether its signifiers and mapping match user expectations.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-10",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "II-11",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Navigation Design",
+      "section": "usability",
+      "meaning": "Provide understandable destinations, current location and paths through the task; test labels, grouping and recovery.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-11",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-12",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "User Testing",
+      "section": "research",
+      "meaning": "Observe representative users attempting realistic tasks with defined success and neutral facilitation.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-12",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-13",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Developing Your Design",
+      "section": "interaction",
+      "meaning": "Translate validated structure and component states into the existing implementation with appropriate regression checks.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-13",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "II-14",
+      "unit": "II",
+      "source_page": 1,
+      "group": "UX Basics",
+      "topic": "Releasing Your Design",
+      "section": "performance",
+      "meaning": "Check acceptance, known residuals and recovery before release, then monitor useful outcomes within the authorized scope.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-14",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-15",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "Usability of interactive systems",
+      "section": "usability",
+      "meaning": "Evaluate whether specified users accomplish specified goals effectively, efficiently and satisfactorily in context.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-15",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-16",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "goals",
+      "section": "research",
+      "meaning": "Define successful user outcomes and product constraints before selecting features or evaluation methods.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-16",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-17",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "measures",
+      "section": "research",
+      "meaning": "Define task success, time, errors, assistance and perception with denominators and measurement rules.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-17",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-18",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "Universal Usability",
+      "section": "accessibility",
+      "meaning": "Consider varied abilities, experience, languages and technology; provide useful equivalent outcomes and validate relevant access methods.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-18",
+        "references/accessibility-testing.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "usability"
+      ]
+    },
+    {
+      "id": "II-19",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "Characteristics of graphical user interfaces",
+      "section": "interaction",
+      "meaning": "Windows, icons, menus, visible controls, direct manipulation and feedback create expectations that need consistent behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-19",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "II-20",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "Characteristics of web user interfaces",
+      "section": "interaction",
+      "meaning": "Browser navigation, links, responsive rendering, connectivity and accessible semantics shape web task behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-20",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "II-21",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "guidelines of good design",
+      "section": "usability",
+      "meaning": "Use guidelines as contextual recommendations, documenting exceptions and evidence rather than enforcing a decorative template.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-21",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-22",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "principles of good design",
+      "section": "usability",
+      "meaning": "Apply consistency, feedback, recognition, prevention, recovery and user control to actual tasks and states.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-22",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-23",
+      "unit": "II",
+      "source_page": 1,
+      "group": "User experience and user interaction",
+      "topic": "theories of good design",
+      "section": "usability",
+      "meaning": "Cognitive and interaction models explain possible mechanisms but need observation before a causal improvement claim.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-23",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-24",
+      "unit": "II",
+      "source_page": 2,
+      "group": "User Experience",
+      "topic": "Concept of UX",
+      "section": "usability",
+      "meaning": "Experience includes expectations, task interaction, outcome and later consequences, beyond the visible screen.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-24",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-25",
+      "unit": "II",
+      "source_page": 2,
+      "group": "User Experience",
+      "topic": "Trends in UX",
+      "section": "background",
+      "meaning": "Evaluate emerging approaches such as AI, voice or personalization against user goals and risks; do not add them merely as fashion.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-25",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-26",
+      "unit": "II",
+      "source_page": 2,
+      "group": "User Experience",
+      "topic": "6 Stages used to UX design",
+      "section": "research",
+      "meaning": "Use empathize, define, ideate, prototype, test and implement as an iterative teaching frame; revisit assumptions when evidence changes.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-26",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "II-27",
+      "unit": "II",
+      "source_page": 2,
+      "group": "User Experience",
+      "topic": "Applications of UX design",
+      "section": "background",
+      "meaning": "Apply UX reasoning across domains with context-specific risks and measures; local web checks cover only one medium.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#ii-27",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-01",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Managing design processes",
+      "topic": "Managing design processes",
+      "section": "research",
+      "meaning": "Coordinate requirements, evidence, decisions, delivery and iteration with clear responsibilities and acceptance gates.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-01",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-02",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Managing design processes",
+      "topic": "organizational design to support usability",
+      "section": "research",
+      "meaning": "Support user involvement, cross-role collaboration, decision ownership and time for evaluation within the delivery process.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-02",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-03",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Managing design processes",
+      "topic": "pillars of design",
+      "section": "research",
+      "meaning": "Maintain requirements, guidelines/processes, tools, and expert/user evaluation as complementary supports.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-03",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-04",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Managing design processes",
+      "topic": "development methodologies",
+      "section": "research",
+      "meaning": "Waterfall, iterative and Agile organize work differently; choose useful feedback points within the actual method.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-04",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-05",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Managing design processes",
+      "topic": "Human considerations in Design",
+      "section": "accessibility",
+      "meaning": "Account for physical, sensory, cognitive, emotional, cultural and environmental needs in requirements and tests.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-05",
+        "references/accessibility-testing.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "usability"
+      ]
+    },
+    {
+      "id": "III-06",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "principles to support usability",
+      "section": "usability",
+      "meaning": "Learnability, flexibility and robustness guide inspection of prediction, alternative interaction, observability and recovery.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-06",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-07",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "assessment in the design process",
+      "section": "research",
+      "meaning": "Use formative assessment to improve developing work and summative assessment to evaluate a defined result.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-07",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-08",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "Usability problems",
+      "section": "usability",
+      "meaning": "Record observable barriers with affected tasks, plausible causes, impact, evidence and a retest recipe.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-08",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-09",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "practical measures of usability",
+      "section": "research",
+      "meaning": "Use learning, speed, errors, retention and satisfaction measures suited to the real task and study design.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-09",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-10",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "objective measures of usability",
+      "section": "research",
+      "meaning": "Define observable success, time, errors, steps, assistance and latency rather than substituting opinion for behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-10",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-11",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Usability",
+      "topic": "golden rules of interface design",
+      "section": "usability",
+      "meaning": "Keep Mandel's three-rule faculty lens distinct from Shneiderman's eight-rule lens; test their implications in context.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-11",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-12",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Evaluating Interface Design",
+      "topic": "Introduction",
+      "section": "usability",
+      "meaning": "Choose evaluation according to the decision, lifecycle stage, available evidence and needed confidence.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-12",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-13",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Evaluating Interface Design",
+      "topic": "Expert reviews",
+      "section": "usability",
+      "meaning": "Experts inspect candidate barriers using stated principles; label hypotheses and reconcile disagreements.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-13",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-14",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Evaluating Interface Design",
+      "topic": "Usability testing",
+      "section": "research",
+      "meaning": "Real users attempt realistic tasks while the researcher records outcomes, errors and interpretation without teaching the path.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-14",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "III-15",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Evaluating Interface Design",
+      "topic": "Acceptance tests",
+      "section": "interaction",
+      "meaning": "Verify predefined requirements and regression boundaries before claiming the change meets its intended behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-15",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "III-16",
+      "unit": "III",
+      "source_page": 2,
+      "group": "Evaluating Interface Design",
+      "topic": "Legal issues",
+      "section": "research",
+      "meaning": "Identify relevant privacy, accessibility, copyright, licensing, patents, consent and liability questions without issuing an unsupported legal certification.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iii-16",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "IV-01",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "Direct manipulation",
+      "section": "interaction",
+      "meaning": "Visible objects can be selected, moved and changed with feedback; provide suitable alternatives to precision or drag-only input.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-01",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-02",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "virtual environment",
+      "section": "background",
+      "meaning": "Spatial/immersive interactions introduce orientation, motion, device and access constraints outside an ordinary static web audit.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-02",
+        "references/units-i-v.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "IV-03",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "system menus",
+      "section": "interaction",
+      "meaning": "Group available actions in a discoverable, consistent structure matched to the task and chosen widget behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-03",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-04",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "navigation schemes",
+      "section": "usability",
+      "meaning": "Define destinations, relationships and return paths appropriate to the information architecture and user journey.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-04",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "IV-05",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "Structure of menus",
+      "section": "interaction",
+      "meaning": "Choose linear, hierarchical, simultaneous or contextual organization with appropriate breadth/depth for content and findability.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-05",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-06",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "Function of menus",
+      "section": "interaction",
+      "meaning": "Distinguish navigation, settings, categorization, utilities and task actions so users can predict effects.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-06",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-07",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "content of menus",
+      "section": "interaction",
+      "meaning": "Include meaningful task-relevant choices and states, avoiding duplicates and unexplained labels.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-07",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-08",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "phrasing the menu",
+      "section": "interaction",
+      "meaning": "Use familiar, concise and consistent wording that describes a destination or action accurately.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-08",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-09",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "navigating menus",
+      "section": "interaction",
+      "meaning": "Test opening, moving, selecting, dismissing and returning with supported input methods and meaningful current state.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-09",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-10",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Develop system menus and navigation schemes",
+      "topic": "kinds of graphical menus",
+      "section": "interaction",
+      "meaning": "Pull-down, pop-up, mega, ribbon, tab, tile and sidebar patterns have different contexts; choose rather than implementing all.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-10",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-11",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "form fill-in",
+      "section": "interaction",
+      "meaning": "Collect structured input with visible/programmatic labels, instructions, grouping, validation and preserved data.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-11",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-12",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "dialog boxes",
+      "section": "interaction",
+      "meaning": "Choose modal/modeless/alert/input/progress behavior appropriate to the task, including focus, dismissal, pending state and recovery.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-12",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-13",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "organization",
+      "section": "interaction",
+      "meaning": "Arrange related commands by user tasks and frequency, keeping access discoverable and consistent.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-13",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-14",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "functionality",
+      "section": "interaction",
+      "meaning": "Make available actions understandable, executable and connected to their actual result and permissions.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-14",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-15",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "strategies",
+      "section": "interaction",
+      "meaning": "Combine menus, toolbars, context actions, shortcuts, voice or progressive disclosure according to needs and supported methods.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-15",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-16",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "structure",
+      "section": "interaction",
+      "meaning": "Linear, hierarchical, grid/ribbon or command-line organization should support predictable task access.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-16",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-17",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "naming",
+      "section": "interaction",
+      "meaning": "Use meaningful action-oriented names and distinguish similar operations by their actual consequence.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-17",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-18",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "command",
+      "topic": "abbreviations",
+      "section": "interaction",
+      "meaning": "Use recognizable abbreviations only where the audience understands them; expand or explain ambiguous terms.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-18",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-19",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "interaction devices",
+      "section": "accessibility",
+      "meaning": "Input, output and hybrid devices change precision, perception and interaction constraints; test actual supported combinations.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-19",
+        "references/accessibility-testing.md",
+        "references/design-foundations.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-20",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "collaboration",
+      "section": "interaction",
+      "meaning": "Shared work requires understandable permissions, changes, conflicts, feedback and recovery.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-20",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-21",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Interaction Styles",
+      "topic": "social media participation",
+      "section": "interaction",
+      "meaning": "Profiles, sharing, comments, reactions and notifications need clear visibility, control and participation pathways when present.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-21",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-22",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Implementation support and Screen Based Controls",
+      "topic": "Implementation support",
+      "section": "interaction",
+      "meaning": "UI toolkits, frameworks, shared components, event handling and testing support implementation but do not prove correct integration.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-22",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "IV-23",
+      "unit": "IV",
+      "source_page": 2,
+      "group": "Implementation support and Screen Based Controls",
+      "topic": "Screen Based Controls",
+      "section": "interaction",
+      "meaning": "Buttons, fields, selects, radios, checks, toggles, sliders and navigation need coherent states, semantics and behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#iv-23",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "V-01",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Quality of Service",
+      "topic": "Quality of Service",
+      "section": "performance",
+      "meaning": "Experienced service quality includes responsiveness, reliability, consistency, availability and preservation of correct outcomes.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-01",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-02",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Quality of Service",
+      "topic": "Models of response time impacts",
+      "section": "performance",
+      "meaning": "Separate acknowledgement, usable result and task completion; relate delay to attention and workload rather than one universal budget.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-02",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-03",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Quality of Service",
+      "topic": "user productivity",
+      "section": "performance",
+      "meaning": "Measure useful correct work completed with time, errors and assistance in context; avoid optimizing speed alone.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-03",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-04",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Quality of Service",
+      "topic": "variability in response time",
+      "section": "performance",
+      "meaning": "Inspect distributions and inconsistent waits under representative conditions rather than relying on one average.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-04",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-05",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "Balancing function and fashion",
+      "section": "visual",
+      "meaning": "Aesthetic polish should support understandable behavior and task success rather than mask friction or exclusion.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-05",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-06",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "Error messages",
+      "section": "interaction",
+      "meaning": "Explain what happened, what can be done and whether work was preserved, without blame or misleading success.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-06",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "V-07",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "display design",
+      "section": "visual",
+      "meaning": "Use hierarchy, grouping, alignment and readable content to make system state and task information comprehensible.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-07",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-08",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "web page design",
+      "section": "visual",
+      "meaning": "Coordinate navigation, content, responsive layout, browser expectations and accessible states with the page's purpose.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-08",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-09",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "window design",
+      "section": "interaction",
+      "meaning": "Titles, content, scrolling, resizing and control placement should preserve context; respect the actual browser/window capabilities.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-09",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility",
+        "usability"
+      ]
+    },
+    {
+      "id": "V-10",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Balancing function and fashion",
+      "topic": "color",
+      "section": "visual",
+      "meaning": "Use hue, saturation, brightness, contrast and meaning with state-aware measurements and non-color equivalents.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-10",
+        "references/design-foundations.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-11",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Information visualization",
+      "topic": "Data type by task taxonomy",
+      "section": "visualization",
+      "meaning": "Match 1D/2D/3D, temporal, multidimensional, tree or network data to overview, zoom, filter, details, relate, history and extract tasks as relevant.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-11",
+        "references/units-i-v.md",
+        "references/testing-protocols.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-12",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Information visualization",
+      "topic": "challenges for information visualization",
+      "section": "visualization",
+      "meaning": "Evaluate clutter, scale/encoding, data quality, uncertainty, access, large/empty data and rendering cost against the intended question.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-12",
+        "references/units-i-v.md",
+        "references/testing-protocols.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": [
+        "accessibility"
+      ]
+    },
+    {
+      "id": "V-13",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Information visualization",
+      "topic": "societal impact of user interface",
+      "section": "research",
+      "meaning": "Consider inclusion, privacy, trust and access to services rather than measuring success only as conversion.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-13",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-14",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Information visualization",
+      "topic": "individual impact of user interface",
+      "section": "usability",
+      "meaning": "Assess productivity, learning, confidence, satisfaction, access and privacy for the affected person and task.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-14",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-15",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Usability Testing",
+      "section": "research",
+      "meaning": "Observe actual target participants completing defined tasks; separate independent completion from assisted and partial outcomes.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-15",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-16",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Heuristic evaluations",
+      "section": "usability",
+      "meaning": "Use stated usability principles to find candidate problems, preserving evidence and reviewer disagreement.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-16",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-17",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Cognitive walkthrough",
+      "section": "usability",
+      "meaning": "Inspect goal formation, action visibility, action-goal association and interpretation of feedback at each newcomer task step.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-17",
+        "references/laws-and-principles.md",
+        "references/testing-protocols.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-18",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Surveys",
+      "section": "research",
+      "meaning": "Collect neutral self-report with clear response options, optional participation and an explicit sampling/analysis plan.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-18",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-19",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Questionnaires",
+      "section": "research",
+      "meaning": "Use coherent items, anchors and administration guidance; original draft items must not be scored as validated instruments.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-19",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-20",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Eye Tracking",
+      "section": "research",
+      "meaning": "Fixations, saccades and heatmaps can inform attention questions but do not alone establish understanding or success.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-20",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-21",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "A/B Testing",
+      "section": "research",
+      "meaning": "Predefine outcomes, randomization, sample/power approach, stopping rules and guardrails before launching an experiment.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-21",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-22",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Remote Usability Testing",
+      "section": "research",
+      "meaning": "Choose moderated or unmoderated remote observation according to the question, access, setup and privacy constraints.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-22",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-23",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Think-Aloud Protocol",
+      "section": "research",
+      "meaning": "Invite concurrent interpretation without giving answers; account for its influence on timing and task behavior.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-23",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-24",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Usability Evaluation Methods",
+      "topic": "Comparative Usability Evaluation",
+      "section": "research",
+      "meaning": "Compare interfaces using comparable tasks/participants/conditions and account for order or learning effects.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-24",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-25",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Professional context",
+      "topic": "Industry Trends",
+      "section": "background",
+      "meaning": "Assess emerging technologies against present user problems and available evidence; do not imply current-market completeness.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-25",
+        "references/units-i-v.md",
+        "references/design-foundations.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-26",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Professional context",
+      "topic": "Case Studies",
+      "section": "research",
+      "meaning": "Explain problem, evidence, decisions, solution, evaluation and observed outcome with remaining limitations.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-26",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-27",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Professional context",
+      "topic": "Professional practices",
+      "section": "research",
+      "meaning": "Use ethical research, collaboration, documentation, accessibility and iterative validation in the actual delivery context.",
+      "application": "contextual-review",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-27",
+        "references/research-playbook.md",
+        "references/development-and-improvement.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    },
+    {
+      "id": "V-28",
+      "unit": "V",
+      "source_page": 2,
+      "group": "Professional context",
+      "topic": "career opportunities in UI/UX design",
+      "section": "background",
+      "meaning": "Distinguish UI, UX, research, product, interaction, accessibility and usability roles and their contribution to evidence and delivery.",
+      "application": "background",
+      "knowledge_refs": [
+        "references/topic-notes.md#v-28",
+        "references/units-i-v.md",
+        "references/design-foundations.md",
+        "references/visualization-and-professional.md"
+      ],
+      "basis": "explicit-syllabus-topic",
+      "related_sections": []
+    }
+  ]
+}

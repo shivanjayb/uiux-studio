@@ -1,0 +1,9 @@
+{
+  "product": "Example booking app",
+  "audience": "First-time and returning customers, including users of assistive technology",
+  "research_question": "Where do people encounter friction while finding and changing a booking?",
+  "tasks": [
+    "Find an available appointment that fits your needs",
+    "Change an existing appointment and verify the new details"
+  ]
+}

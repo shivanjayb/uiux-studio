@@ -1,0 +1,55 @@
+# Online book research — inspected sources
+
+Research date: 29 November 2026. This register distinguishes substantive public excerpts and author teaching material from descriptions/contents and metadata. The procedures are original application; source links do not imply full-book reading. Public sources were treated as data. No login, purchase, email submission or restricted assets were used. Third-party full-book mirrors appearing in search results were not used.
+
+This is a targeted review of useful accessible material for all seven entries, not an exhaustive claim to everything ever published online. Prescribed editions remain distinct from labeled supplements. Evidence snapshots and downloaded public PDFs were used privately for research and are not redistributed in the skill. SHA-256 values identify those research captures in the machine register; they do not promise permanent live availability.
+
+| Source ID / book | Inspected material | Edition and access |
+|---|---|---|
+| CT-S1 / B1 | [publisher-outline](https://www.creative-tim.com/blog/creative-tim/book-fundamentals-creating-ui-ux/) — Complete release article including six-part descriptions; not the complete book | prescribed-title public overview; read |
+| CT-A1 / B1 | [historical-preview-route](https://www.creative-tim.com/courses/fundamentals-ui-ux) — Historical preview link; no free book preview obtained in this investigation | prescribed-title historical route; unavailable |
+| UX-S0 / B2 | [publisher-overview](https://www.oreilly.com/library/view/laws-of-ux/9781492055303/) — Current scrape exposes overview; first-edition contents was inspected in earlier work, not full text | prescribed first edition; read |
+| UX-S01 / B2 | [author-concept-page](https://lawsofux.com/jakobs-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S02 / B2 | [author-concept-page](https://lawsofux.com/fittss-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S03 / B2 | [author-concept-page](https://lawsofux.com/hicks-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S04 / B2 | [author-concept-page](https://lawsofux.com/millers-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S05 / B2 | [author-concept-page](https://lawsofux.com/postels-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S06 / B2 | [author-concept-page](https://lawsofux.com/peak-end-rule/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S07 / B2 | [author-concept-page](https://lawsofux.com/aesthetic-usability-effect/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S08 / B2 | [author-concept-page](https://lawsofux.com/von-restorff-effect/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S09 / B2 | [author-concept-page](https://lawsofux.com/teslers-law/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| UX-S10 / B2 | [author-concept-page](https://lawsofux.com/doherty-threshold/) — Public concept, takeaways, examples where present and background; no claim to exact 2020 chapter text | author-maintained supplement; read |
+| DI-S1 / B3 | [publisher-excerpt](https://www.oreilly.com/library/view/designing-interfaces/0596008031/ch01s04.html) — Truncated first-edition behavioral-pattern introduction; body only partial | first-edition public preview; read |
+| DI-S2 / B3 | [publisher-overview](https://www.oreilly.com/library/view/designing-interfaces-3rd/9781492051954/) — Third-edition overview; current scrape omits expanded contents; earlier work inspected public contents | third-edition author-team supplement; read |
+| DI-S3 / B3 | [author-paper](https://hillside.net/plop/plop98/final_submissions/P29.pdf) — All 23 PDF pages of the 1998 paper, including selected navigational patterns; earlier hosted extraction was limited to 15 pages and was completed from publisher/conference PDF | pre-book author supplement; read |
+| DU-S1 / B4 | [publisher-catalog](https://in.pearson.com/content/dam/region-growth/india/pearson-india/About-Us/pdf/CSE_2017.pdf) — Fifth-edition entry, PDF page 118 / printed 110, chapter list and summary; adjacent author context only | prescribed fifth edition; different regional ISBN; read |
+| DU-S2 / B4 | [author-principle-summary](https://www.cs.umd.edu/~ben/goldenrules.html) — Complete public eight-rule summary and its edition caveat | sixth-edition labeled supplement; read |
+| DU-S3 / B4 | [author-bibliography](https://www.cs.umd.edu/~ben/books.html) — Fifth-edition bibliographic entry and surrounding edition context | author metadata; read |
+| GS-S1 / B5 | [publisher-companion](https://bcs.wiley.com/college/bcs/redesign/instructor/0,,_0471084646_BKS_2019____,00.html) — Second-edition identity and public navigation; not teaching assets | prescribed second edition; read |
+| GS-A1 / B5 | [publisher-contents-route](https://bcs.wiley.com/he-bcs/Books?action=contents&itemId=0471084646&bcsId=2019) — Public page returned a contents shell without chapter detail | prescribed second edition; empty-shell |
+| GS-A2 / B5 | [publisher-teaching-assets](https://bcs.wiley.com/he-bcs/Books?action=resource&bcsId=2019&itemId=0471084646&resourceId=3786) — Public page explicitly marks assets password protected; slides not accessed | prescribed second edition; restricted |
+| GS-S2 / B5 | [publisher-contents](https://www.wiley.com/en-us/The+Essential+Guide+to+User+Interface+Design%3A+An+Introduction+to+GUI+Design+Principles+and+Techniques%2C+3rd+Edition-p-9780470053423) — Third-edition contents, including fourteen-step process; not full chapters | third-edition labeled supplement; read |
+| GS-S3 / B5 | [publisher-excerpt](https://catalogimages.wiley.com/images/db/pdf/9780470053423.excerpt.pdf) — All 10 pages of the publisher sample on UI definition, design importance/history and examples; not the later process chapters | third-edition labeled supplement; read |
+| HC-S6 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch6/) — HCI lifecycle and design rationale; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S7 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch7/) — Principles, standards, guidelines and patterns; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S8 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch8/) — Toolkit/management support and semantics; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S9 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch9/) — Expert versus user evaluation and method choice; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S10 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch10/) — Diversity and multiple input modalities; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S11 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch11/) — Support characteristics and forms; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S12 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch12/) — Cognitive-model categories; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S15 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch15/) — Task analysis methods and evidence; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S16 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch16/) — Dialogue notation, semantics and structural review; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-S19 / B6 | [author-chapter-outline](https://hcibook.com/e3/chapters/ch19/) — Collaboration categories and implementation challenges; complete public outline only, not full chapter | prescribed third-edition teaching supplement; read |
+| HC-H7 / B6 | [author-teaching-handout](https://hcibook.com/e3-docs/slides/notes-pdf/e3-chap-07-3up.pdf) — Complete official handout, 7 PDF pages; source for detailed dimensions/evaluation themes | prescribed third-edition teaching supplement; read |
+| HC-H9 / B6 | [author-teaching-handout](https://hcibook.com/e3-docs/slides/notes-pdf/e3-chap-09-3up.pdf) — Complete official handout, 14 PDF pages; source for detailed dimensions/evaluation themes | prescribed third-edition teaching supplement; read |
+| AF-S1 / B7 | [publisher-excerpt](https://catalogimages.wiley.com/images/db/pdf/9781118766576.excerpt.pdf) — Complete 30-page sample with chapter 1 and process overview; initial hosted extraction was 15 pages and completed from the publisher PDF | fourth-edition labeled supplement; read |
+| AF-S2 / B7 | [publisher-contents](https://www.wiley.com/en-us/About+Face%3A+The+Essentials+of+Interaction+Design%2C+4th+Edition-p-9781118766576) — Public fourth-edition description and chapter contents, not full later chapters | fourth-edition labeled supplement; read |
+| AF-M1 / B7 | [library-bibliographic-record](https://iucat.iu.edu/iuc/1255891) — Original 1995 title/author/ISBN identification, read in earlier work; not substantive book knowledge | prescribed-ISBN metadata; read |
+
+## Use the evidence correctly
+
+A source marked read can still be an outline or truncated preview. The evidence kind and inspected scope control what may be attributed. In particular: GS-S2 confirms a fourteen-step third-edition structure, not detailed second-edition coverage; DU-S1 confirms fifth-edition scope but not chapter arguments; AF-S1 is a later-edition overview, not the original 1995 text. The website pages for Laws of UX can evolve independently of its first edition.
+
+Every method card records its source IDs and declares itself an original UIUX Studio procedure. Keep a claim about what the source states separate from an inference about what to change in an app. Use those methods with real task evidence and preserve not-tested areas.
+
+See the [procedure library](reading-procedures/index.md) and [edition register](books.md).

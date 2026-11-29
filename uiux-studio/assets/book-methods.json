@@ -1,0 +1,1649 @@
+{
+  "schema_version": 1,
+  "version": "2.1.0",
+  "scope": "61 original procedures informed by public material for all seven prescribed reading entries",
+  "procedures": [
+    {
+      "id": "CT-01",
+      "book": "B1",
+      "title": "Audit element purpose and states",
+      "sections": [
+        "visual",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/creative-tim.md",
+      "reference_section": "CT-01",
+      "source_ids": [
+        "CT-S1"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Real element/section/page task and state evidence, rationale, affected consumers and retest.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "CT-02",
+      "book": "B1",
+      "title": "Compose sections around information needs",
+      "sections": [
+        "visual",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/creative-tim.md",
+      "reference_section": "CT-02",
+      "source_ids": [
+        "CT-S1"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Real element/section/page task and state evidence, rationale, affected consumers and retest.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "CT-03",
+      "book": "B1",
+      "title": "Fit the page to its task",
+      "sections": [
+        "visual",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/creative-tim.md",
+      "reference_section": "CT-03",
+      "source_ids": [
+        "CT-S1"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Real element/section/page task and state evidence, rationale, affected consumers and retest.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "CT-04",
+      "book": "B1",
+      "title": "Evaluate visual examples without copying blindly",
+      "sections": [
+        "visual",
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/creative-tim.md",
+      "reference_section": "CT-04",
+      "source_ids": [
+        "CT-S1"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Real element/section/page task and state evidence, rationale, affected consumers and retest.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-01",
+      "book": "B2",
+      "title": "Familiarity and model transfer",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-01",
+      "source_ids": [
+        "UX-S01"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-02",
+      "book": "B2",
+      "title": "Target acquisition",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-02",
+      "source_ids": [
+        "UX-S02"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-03",
+      "book": "B2",
+      "title": "Complex choice",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-03",
+      "source_ids": [
+        "UX-S03"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-04",
+      "book": "B2",
+      "title": "Memory and chunking",
+      "sections": [
+        "usability",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-04",
+      "source_ids": [
+        "UX-S04"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-05",
+      "book": "B2",
+      "title": "Tolerant, unambiguous input",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-05",
+      "source_ids": [
+        "UX-S05"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-06",
+      "book": "B2",
+      "title": "High-impact moments and endings",
+      "sections": [
+        "usability",
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-06",
+      "source_ids": [
+        "UX-S06"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-07",
+      "book": "B2",
+      "title": "Appearance versus observed performance",
+      "sections": [
+        "visual",
+        "usability",
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-07",
+      "source_ids": [
+        "UX-S07"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-08",
+      "book": "B2",
+      "title": "Meaningful distinctiveness",
+      "sections": [
+        "visual",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-08",
+      "source_ids": [
+        "UX-S08"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-09",
+      "book": "B2",
+      "title": "Placement of unavoidable complexity",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-09",
+      "source_ids": [
+        "UX-S09"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-10",
+      "book": "B2",
+      "title": "Responsiveness with truthful feedback",
+      "sections": [
+        "performance"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-10",
+      "source_ids": [
+        "UX-S10"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-11",
+      "book": "B2",
+      "title": "Ethics and evidence before optimization",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-11",
+      "source_ids": [
+        "UX-S0"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "UX-12",
+      "book": "B2",
+      "title": "Principle experiment record",
+      "sections": [
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/laws-of-ux.md",
+      "reference_section": "UX-12",
+      "source_ids": [
+        "UX-S0"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Observed friction, candidate psychological mechanism, alternative, task-specific check and uncertainty.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-01",
+      "book": "B3",
+      "title": "Pattern selection record",
+      "sections": [
+        "usability",
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-01",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-02",
+      "book": "B3",
+      "title": "Orientation, destination and return",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-02",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-03",
+      "book": "B3",
+      "title": "Exploration and incremental work",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-03",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-04",
+      "book": "B3",
+      "title": "Relevant actions and explanations",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-04",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-05",
+      "book": "B3",
+      "title": "History and resumable context",
+      "sections": [
+        "interaction",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-05",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-06",
+      "book": "B3",
+      "title": "Truthful ongoing-work signals",
+      "sections": [
+        "performance",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-06",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DI-07",
+      "book": "B3",
+      "title": "Compose patterns without losing coherence",
+      "sections": [
+        "visual",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-interfaces.md",
+      "reference_section": "DI-07",
+      "source_ids": [
+        "DI-S1",
+        "DI-S2",
+        "DI-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Context/problem/forces, chosen pattern, alternatives/consequences and executed navigation/state evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-01",
+      "book": "B4",
+      "title": "Define measurable usability requirements",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-01",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-02",
+      "book": "B4",
+      "title": "Organize design work and decisions",
+      "sections": [
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-02",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-03",
+      "book": "B4",
+      "title": "Translate the eight-rule lens into observable checks",
+      "sections": [
+        "usability",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-03",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-04",
+      "book": "B4",
+      "title": "Select an interaction style",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-04",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-05",
+      "book": "B4",
+      "title": "Combine expert, participant and acceptance evidence",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-05",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "DU-06",
+      "book": "B4",
+      "title": "Service quality, help and information work",
+      "sections": [
+        "performance",
+        "visualization",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/designing-user-interface.md",
+      "reference_section": "DU-06",
+      "source_ids": [
+        "DU-S1",
+        "DU-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Defined requirement or task, appropriate method, expected/actual result and scoped acceptance evidence.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-01",
+      "book": "B5",
+      "title": "Users and work context",
+      "sections": [
+        "research",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-01",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-02",
+      "book": "B5",
+      "title": "Domain and business function",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-02",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-03",
+      "book": "B5",
+      "title": "Screen purpose and hierarchy",
+      "sections": [
+        "visual",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-03",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-04",
+      "book": "B5",
+      "title": "Menu and route organization",
+      "sections": [
+        "interaction",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-04",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-05",
+      "book": "B5",
+      "title": "Working surfaces and overlays",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-05",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-06",
+      "book": "B5",
+      "title": "Interaction devices",
+      "sections": [
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-06",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-07",
+      "book": "B5",
+      "title": "Select controls by semantics",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-07",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-08",
+      "book": "B5",
+      "title": "Text and messages",
+      "sections": [
+        "interaction",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-08",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-09",
+      "book": "B5",
+      "title": "Feedback, guidance and assistance",
+      "sections": [
+        "interaction",
+        "performance"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-09",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-10",
+      "book": "B5",
+      "title": "Language and inclusive access",
+      "sections": [
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-10",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-11",
+      "book": "B5",
+      "title": "Meaningful imagery and symbols",
+      "sections": [
+        "visual",
+        "accessibility",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-11",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-12",
+      "book": "B5",
+      "title": "Color roles and state",
+      "sections": [
+        "visual",
+        "accessibility",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-12",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-13",
+      "book": "B5",
+      "title": "Integrated layout",
+      "sections": [
+        "visual",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-13",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "GS-14",
+      "book": "B5",
+      "title": "Evaluate and refine",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/galitz.md",
+      "reference_section": "GS-14",
+      "source_ids": [
+        "GS-S1",
+        "GS-S2",
+        "GS-S3"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Task/people/constraint, relevant screen/control state, design rationale and reproduced retest or not-tested gap.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-01",
+      "book": "B6",
+      "title": "Select the right authority and abstraction",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-01",
+      "source_ids": [
+        "HC-H7"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-02",
+      "book": "B6",
+      "title": "Evaluate learnability in five dimensions",
+      "sections": [
+        "usability",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-02",
+      "source_ids": [
+        "HC-H7"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-03",
+      "book": "B6",
+      "title": "Evaluate flexibility in five dimensions",
+      "sections": [
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-03",
+      "source_ids": [
+        "HC-H7"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-04",
+      "book": "B6",
+      "title": "Evaluate robustness in four dimensions",
+      "sections": [
+        "usability",
+        "performance",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-04",
+      "source_ids": [
+        "HC-H7"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-05",
+      "book": "B6",
+      "title": "Task and dialogue modeling",
+      "sections": [
+        "interaction",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-05",
+      "source_ids": [
+        "HC-S15",
+        "HC-S16"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-06",
+      "book": "B6",
+      "title": "Choose an evaluation setting and method",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-06",
+      "source_ids": [
+        "HC-H9",
+        "HC-S9"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-07",
+      "book": "B6",
+      "title": "Design an interpretable comparative study",
+      "sections": [
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-07",
+      "source_ids": [
+        "HC-H9"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-08",
+      "book": "B6",
+      "title": "Observe without rewriting the evidence",
+      "sections": [
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-08",
+      "source_ids": [
+        "HC-H9"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-09",
+      "book": "B6",
+      "title": "Implement coherent behavior, support and collaboration",
+      "sections": [
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-09",
+      "source_ids": [
+        "HC-S8",
+        "HC-S11",
+        "HC-S19"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "HC-10",
+      "book": "B6",
+      "title": "Diversity and multimodal outcomes",
+      "sections": [
+        "accessibility",
+        "visualization"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/hci.md",
+      "reference_section": "HC-10",
+      "source_ids": [
+        "HC-S10"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "Relevant HCI dimension or method, actual task/context, model/assumptions, evidence type and limits.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-01",
+      "book": "B7",
+      "title": "Separate goals, activities, tasks and implementation",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-01",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-02",
+      "book": "B7",
+      "title": "Compare three models",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-02",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-03",
+      "book": "B7",
+      "title": "Connect research to models",
+      "sections": [
+        "research"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-03",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-04",
+      "book": "B7",
+      "title": "Derive requirements before choosing widgets",
+      "sections": [
+        "research",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-04",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-05",
+      "book": "B7",
+      "title": "Build and challenge the interaction framework",
+      "sections": [
+        "interaction",
+        "usability"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-05",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-06",
+      "book": "B7",
+      "title": "Refine behavior, content and visual states",
+      "sections": [
+        "visual",
+        "interaction",
+        "accessibility"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-06",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-07",
+      "book": "B7",
+      "title": "Support implementation without losing rationale",
+      "sections": [
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-07",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    },
+    {
+      "id": "AF-08",
+      "book": "B7",
+      "title": "Reduce unnecessary work while preserving control",
+      "sections": [
+        "usability",
+        "interaction"
+      ],
+      "modes": [
+        "full",
+        "test",
+        "research",
+        "develop",
+        "update"
+      ],
+      "reference": "references/reading-procedures/about-face.md",
+      "reference_section": "AF-08",
+      "source_ids": [
+        "AF-S1",
+        "AF-S2"
+      ],
+      "origin": "uiux-studio-original-procedure",
+      "attribution": "Sources support concepts, outline themes or an explicitly labeled supplementary edition; this card is not a verbatim author checklist.",
+      "required_evidence": "User goal/evidence, scenario-to-requirement/behavior decision, implementation scope and actual outcome check.",
+      "initial_status": "not-executed",
+      "participant_work": "Requires real participants and authorized collection for participant outcome claims; expert preparation alone is not participant testing."
+    }
+  ]
+}
