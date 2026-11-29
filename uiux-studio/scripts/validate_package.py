@@ -29,7 +29,7 @@ def validate(root, archive=None):
     root=Path(root).resolve()
     for name in REQUIRED:
         if not (root/name).is_file(): raise ValueError('Missing required file: '+name)
-    skill=(root/'SKILL.md').read_text()
+    skill=(root/'SKILL.md').read_text(encoding='utf-8')
     if not skill.startswith('---\n'): raise ValueError('Missing frontmatter')
     front=skill.split('---',2)[1]
     if not re.search(r'^name: uiux-studio$',front,re.M) or not re.search(r'^description: \S',front,re.M):
@@ -40,9 +40,9 @@ def validate(root, archive=None):
         if file.is_symlink(): raise ValueError('Symlink in package')
         if not file.is_file() or '__pycache__' in file.parts or file.suffix=='.pyc': continue
         relative=file.relative_to(root).as_posix()
-        if file.suffix=='.py': compile(file.read_text(),str(file),'exec')
+        if file.suffix=='.py': compile(file.read_text(encoding='utf-8'),str(file),'exec')
         if file.suffix=='.md':
-            for link in re.findall(r'\]\(([^)]+)\)',file.read_text()):
+            for link in re.findall(r'\]\(([^)]+)\)',file.read_text(encoding='utf-8')):
                 if '://' in link or link.startswith('#'): continue
                 target=(file.parent/link.split('#')[0]).resolve()
                 if not target.is_relative_to(root) or not target.exists(): raise ValueError(f'Broken/unsafe link in {relative}: {link}')

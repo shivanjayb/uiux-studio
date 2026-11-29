@@ -43,7 +43,7 @@ class DistributionTests(unittest.TestCase):
         self.assertTrue((target/'references/reading-procedures/hci.md').is_file())
         (target/'local-note.txt').write_text('keep')
         with self.assertRaises(ValueError): installer.install(installer.SOURCE,target)
-        self.assertEqual((target/'local-note.txt').read_text(),'keep')
+        self.assertEqual((target/'local-note.txt').read_text(encoding='utf-8'),'keep')
 
     def test_invalid_project_scope_and_recursive_destination_refused(self):
         with self.assertRaises(ValueError): installer.destination('codex','project')
@@ -70,7 +70,7 @@ class DistributionTests(unittest.TestCase):
             self.assertIn('uiux-studio/LICENSE',z.namelist())
             self.assertTrue(all(n.startswith('uiux-studio/') for n in z.namelist()))
             self.assertFalse(any('__pycache__' in n for n in z.namelist()))
-        self.assertEqual((first.parent/'SHA256SUMS.txt').read_text(),sha+'  skill.zip\n')
+        self.assertEqual((first.parent/'SHA256SUMS.txt').read_text(encoding='utf-8'),sha+'  skill.zip\n')
 
 
 if __name__=='__main__':

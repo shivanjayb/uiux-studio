@@ -172,7 +172,7 @@ def main(argv=None):
         print(f"Prepared {args.mode} mode, {len(plan['selected_sections'])} specialist briefs. Source untouched. Output: {out}")
         print('Host AI must now execute SKILL.md workflow; no agents or browser tests were launched by this helper.')
         if plan['source_coverage']=='no-supported-files' and args.mode!='develop': return 3
-        if plan['source_report'] and json.loads((out/'audit.json').read_text())['skipped']: return 3
+        if plan['source_report'] and json.loads((out/'audit.json').read_text(encoding='utf-8'))['skipped']: return 3
         return 0
     except (OSError,ValueError,KeyError,TypeError) as e:
         print(f'Error: {e}',file=sys.stderr)
