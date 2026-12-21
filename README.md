@@ -1,8 +1,12 @@
 # UIUX Studio
 
-A portable UI/UX skill for AI coding agents: research, test, develop and improve web interfaces using a detailed knowledge base and evidence-driven workflows.
+UIUX Studio is a portable skill for researching, reviewing and improving interfaces with a coding agent. It helps teams turn loosely defined design concerns into scoped review tasks, evidence and actionable findings.
 
-**[Download the skill ZIP](https://github.com/shivanjayb/uiux-studio/releases/latest/download/skill.zip)** · **[Installation guide](docs/INSTALLATION.md)** · **[Full manual](uiux-studio/README.md)** · **[All releases](https://github.com/shivanjayb/uiux-studio/releases)**
+**[Get the latest release](https://github.com/shivanjayb/uiux-studio/releases/latest)** · **[Installation guide](docs/INSTALLATION.md)** · **[Full manual](uiux-studio/README.md)**
+
+## How it works
+
+Choose a workflow mode and point it at the app to review. Local Python helpers prepare static audit reports, research materials and specialist briefs. The agent or reviewer uses those materials alongside source review, browser evidence and user research, depending on the task. The package supports review without an API key through its standalone helpers.
 
 ## What you get
 
